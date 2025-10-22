@@ -1,0 +1,105 @@
+@media only screen and (max-width: 460px) {
+.hamburg i{
+  display: block;
+}
+.menu a{
+  display: none;
+}
+.leftNav i{
+  display: none;
+}
+.leftNav button{
+  display: none;
+}
+.product{
+  justify-content: center;
+}
+.product img{
+  width: 390px;
+  height: 310px;
+}
+.product h1{
+  font-size: 25px;
+}
+/* service responsive start*/
+.service{
+  flex-wrap: wrap;
+  gap: 30px;
+}
+/* service end */
+
+.vgt1{
+  display: wrap;
+padding: 10px;
+justify-items: center;
+
+  background-color: aliceblue;
+  width: 170px;
+  height: 50px;
+  gap: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 1px 1px rgb(197, 195, 195);
+  cursor: pointer;
+} 
+.card{
+  flex-wrap: wrap;
+  gap: 3px;
+ margin-left: 88px; 
+}
+.vgt h3{
+  color: green;
+  font-size: 26px;
+  margin-left: 88px;
+}
+
+
+.rice{
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+.arrival{
+  justify-content: center;
+}
+.arrival h3{
+  color: green;
+  font-size: 28px;
+  text-align: center;
+}
+.arrivalOffer{
+  display: flex;
+  width: 358.62px;
+  height: 190.84px;
+  background-color: green;
+  border-radius: 10px;
+  margin-left: -95px;
+}
+.dawat-logo button{
+  width: 177.93px;
+  height: 35.95px;
+  margin-left: 50px;
+  margin-top: 5px;
+  color: white;
+  background-color: rgb(87, 194, 87);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.dawat-logo img{
+  width: 113.4px;
+  height: 42.41;
+}
+.dawat-img{
+  width: 147.51px;
+  height: 172.4px;
+}
+.india{
+  background-color: rgb(2, 2, 75);
+  display: flex;
+  width: 358.62px;
+  height: 190.84px;
+  border-radius: 10px;
+  margin-left: -95px;
+}
+}
